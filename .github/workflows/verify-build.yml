@@ -25,6 +25,9 @@ jobs:
       - name: build lib
         run: pnpm lib
 
+      - name: Check Sass deprecations including dependencies
+        run: pnpm test:sass
+
       - name: build demo
         run: pnpm build
 

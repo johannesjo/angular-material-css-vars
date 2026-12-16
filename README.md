@@ -219,6 +219,17 @@ In case you are still using the legacy components, you can use the package [angu
 | 12      | 2.x                       |
 | 11      | 1.x                       |
 
+### Storybook Sass warning `[if-function]`
+
+Check the first file in the Sass warning. If it points into `@angular/material`
+(for example, `core/m2/_theming.scss`), the deprecated `if()` comes from Material.
+Angular CLI can hide dependency warnings that Storybook reports.
+
+On Angular 21 with `angular-material-css-vars` 10.x, update Material and CDK
+together to 21.2.x. Material 21.2.0 removed the calls seen in 21.1.0.
+On Angular 22 with this library's 11.x release, check that Storybook resolves
+Material 22 and that no older copy appears in the warning path.
+
 ## Credit...
 
 ...goes to @zbirizdo [project](https://github.com/zbirizdo/material-css-vars) on which parts of this are based which is in turn supposedly based on [this gist](https://gist.github.com/shprink/c7f333e3ad51830f14a6383f3ab35439).

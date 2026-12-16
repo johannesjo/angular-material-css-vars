@@ -5,6 +5,7 @@
     "ng": "ng",
     "start": "ng serve",
     "build": "ng build",
+    "test:sass": "sass --fatal-deprecation=if-function --load-path=node_modules --no-source-map src/styles.scss dist/test-sass.css",
     "test": "ng test",
     "lint": "ng lint",
     "ubl": "npx browserslist@latest --update-db",
@@ -70,6 +71,7 @@
     "ng-packagr": "^22.0.0",
     "npm-run-all": "^4.1.5",
     "prettier": "^3.8.3",
+    "sass": "1.99.0",
     "typescript": "~6.0.3",
     "typescript-eslint": "^8.60.0"
   },
